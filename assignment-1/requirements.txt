@@ -1,0 +1,14 @@
+torch>=2.4
+transformers>=5.0
+accelerate
+python-docx
+pillow
+numpy
+pandas
+easyocr
+ocrmac; sys_platform == "darwin"
+dateparser
+word2number
+fastapi
+uvicorn
+python-multipart
